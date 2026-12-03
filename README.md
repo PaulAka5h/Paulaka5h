@@ -81,9 +81,8 @@ I'm Akash, a BSc CSE student in Bangladesh, still in the learning stage and curi
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=paulaka5h&show_icons=true&hide_border=true&bg_color=0B0B1A&title_color=FF2E93&icon_color=FF8A00&text_color=FFFFFF&ring_color=00E5FF" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=paulaka5h&layout=compact&hide_border=true&bg_color=0B0B1A&title_color=FF2E93&text_color=FFFFFF" alt="top languages"/>
-
+<img height="180" src="https://github-stats-extended.vercel.app//api?username=paulaka5h&show_icons=true&hide_border=true&bg_color=0B0B1A&title_color=FF2E93&icon_color=FF8A00&text_color=FFFFFF&ring_color=00E5FF" alt="stats"/>
+<img height="180" src="https://github-stats-extended.vercel.app//api/top-langs/?username=paulaka5h&layout=compact&hide_border=true&bg_color=0B0B1A&title_color=FF2E93&text_color=FFFFFF" alt="top languages"/>
 <img src="https://streak-stats.demolab.com?user=paulaka5h&hide_border=true&background=0B0B1A&ring=FF2E93&fire=FF8A00&currStreakLabel=FFFFFF&sideLabels=FF8A00&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=00E5FF" alt="streak"/>
 
 </div>
