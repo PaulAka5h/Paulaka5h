@@ -84,6 +84,7 @@ I'm Akash, a BSc CSE student in Bangladesh, still in the learning stage and curi
 <img height="180" src="https://github-stats-extended.vercel.app//api?username=paulaka5h&show_icons=true&hide_border=true&bg_color=0B0B1A&title_color=FF2E93&icon_color=FF8A00&text_color=FFFFFF&ring_color=00E5FF" alt="stats"/>
 <img height="180" src="https://github-stats-extended.vercel.app//api/top-langs/?username=paulaka5h&layout=compact&hide_border=true&bg_color=0B0B1A&title_color=FF2E93&text_color=FFFFFF" alt="top languages"/>
 <img src="https://streak-stats.demolab.com?user=paulaka5h&hide_border=true&background=0B0B1A&ring=FF2E93&fire=FF8A00&currStreakLabel=FFFFFF&sideLabels=FF8A00&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=00E5FF" alt="streak"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=PaulAka5h&bg_color=0B0B1A&color=FF2E93&line=FF8A00&point=00E5FF&area=true&area_color=7B2FF7&hide_border=true&custom_title=VICE%20CITY%20ACTIVITY" width="100%" alt="Contribution graph"/>
 
 </div>
 
@@ -102,6 +103,9 @@ I'm Akash, a BSc CSE student in Bangladesh, still in the learning stage and curi
 <a href="mailto:paulakash187@gmail.com">
   <img src="https://img.shields.io/badge/Mail-Contact%20me-00E5FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B0B1A" alt="Mail"/>
 </a>
+<p align="center">
+  <img src="https://hits.sh/github.com/PaulAka5h.svg?style=for-the-badge&label=PEDESTRIANS%20SPOTTED&color=FF2E93&labelColor=0B0B1A" alt="Visitors"/>
+</p>
 
 </div>
 
