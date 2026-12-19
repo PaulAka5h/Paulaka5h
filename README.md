@@ -34,7 +34,7 @@ I'm Akash, a BSc CSE student in Bangladesh, still in the learning stage and curi
 | Class | CSE undergrad |
 | Main quest | Game development and software development |
 | Side quests | Hackathons, web apps, AI tools |
-| Crews | Niter Computer Club |
+| Crews | None |
 
 <br/>
 
