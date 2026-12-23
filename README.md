@@ -61,9 +61,10 @@ I'm Akash, a BSc CSE student in Bangladesh, still in the learning stage and curi
 
 | Mission | What it is |
 |:--|:--|
-| **[CampusEase](https://campusease-git-main-danial17.vercel.app)** | Student life web app for NITER: room and seat finder, notices, bus tracking, lost and found | 
-| **[Pokkho AI](https://pokkhoai.vercel.app)** | AI Builders Congress project: strategy engine and dashboards for Bangladesh lawyers |
-| **[Portfolio Website](https://paulakash.vercel.app)** | My personal site |
+| **[CampusEase](https://campusease-git-main-danial17.vercel.app)** | Student life web app for NITER: room and seat finder, notices, bus tracking, lost and found. | 
+| **[Pokkho AI](https://pokkhoai.vercel.app)** | AI Builders Congress project: strategy engine and dashboards for Bangladesh lawyers. |
+| **[Portfolio Website](https://paulakash.vercel.app)** | My personal site. |
+| **[Ticket Tracker](https://star-cineplex-ticket-tracker.up.railway.app)** | A movie ticket tracker that emails you when Star Cineplex has matching shows. |
 <!--| **NITER Alumni Connect** | Platform that connects NITER students with alumni | -->
 
 <!-- > Add repo links to each one, for example `[CampusEase](https://github.com/paulaka5h/REPO_NAME)`. -->
